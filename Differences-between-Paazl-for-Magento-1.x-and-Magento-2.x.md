@@ -1,13 +1,11 @@
-## The main differences between Paazl extension for Magento1 and the new nextension for Magento2:
+## Main differences between the Paazl Mag1 extension and Paazl Mag2 extension:
 
-### Improvements in Magento 2 extension:
-- Availability of Paazl Checkout Widget ([Read more here](https://www.paazl.com/delivery-experience/))
-- Build on REST API
+The new Paazl Magento2 extension is all about the delivery experience of consumers. It comes with the brand new Paazl Checkout Widget that helps you display any type delivery method in your Magento checkout. Think of any type of home delivery (e.g. same-day, next-day, nominated-day) and thousands of carrier pickup points. With our checkout widget we even support click & collect @your store ([See more here](https://vimeo.com/362771849/)).  
 
+The typical Magento2 customer for this extension has international ambitions, high volume delivery and processes its shipments via an ERP/OMS/WMS. Paazl shipping capabilities from the backend of Magento are therefore limited. The following is no longer supported (in comparison to the Paazl Mag1 extension).    
 
-### Not available in the Magento 2 extension:
--    Changing the shipping option of orders already sent to Paazl
--    Using a Paazl shipping option for orders created in the Magento Amin
+-    Changing the delivery method of orders already sent to Paazl
+-    Applying a Paazl delivery method for orders created in the Magento backend
 -    Printing shipping labels via the Orders overview
--    Adding shipping labels on the packing slip
+-    Adding shipping labels on the Magento packing slip
 -    Track&trace status / tracking link in the Magento Admin and Customer Account
