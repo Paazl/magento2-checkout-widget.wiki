@@ -1,4 +1,4 @@
-The main differences between Paazl extension for Magento1 and the new nextension for Magento2:
+## The main differences between Paazl extension for Magento1 and the new nextension for Magento2:
 
 Not available in the Magento 2 extension:
 -    Changing the shipping option of orders already sent to Paazl
