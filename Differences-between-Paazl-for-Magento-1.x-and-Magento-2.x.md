@@ -1,5 +1,10 @@
 ## The main differences between Paazl extension for Magento1 and the new nextension for Magento2:
 
+Improvements in Magento 2 extension:
+- Availability of Paazl Checkout Widget
+- Build on REST API
+
+
 Not available in the Magento 2 extension:
 -    Changing the shipping option of orders already sent to Paazl
 -    Using a Paazl shipping option for orders created in the Magento Amin
