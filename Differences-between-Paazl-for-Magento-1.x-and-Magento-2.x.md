@@ -4,8 +4,11 @@ The new Paazl Magento2 extension is all about the delivery experience of consume
 
 The typical Magento2 customer for this extension has international ambitions, high volume delivery and processes its shipments via an ERP/OMS/WMS. Paazl shipping capabilities from the backend of Magento are therefore limited. The following is no longer supported (in comparison to the Paazl Mag1 extension).    
 
--    Changing the delivery method of orders already sent to Paazl
--    Applying a Paazl delivery method for orders created in the Magento backend
 -    Printing shipping labels via the Orders overview
 -    Adding shipping labels on the Magento packing slip
 -    Track&trace status / tracking link in the Magento Admin and Customer Account
+
+Note that we expect to add the (previously, un-supported) functionality listed below to the Paazl Mag2 extension before the end of 2019:
+-    Changing the delivery method of orders already sent to Paazl
+-    Applying a Paazl delivery method for orders created in the Magento backend
+  
